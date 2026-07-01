@@ -1,0 +1,53 @@
+canonical_identifier: bkk:krp/KR6f0072/bkk/v1/markers/0
+seq: 0
+markers:
+  front:
+  - {type: page-break, offset: 0, content: '', id: KR6f0072_T_000-0173a, 'n': 0173a, ed: T, source_xml_id: T37.1749.0173a}
+  - {type: line-break, offset: 0, content: '', id: KR6f0072_T_000-0173a01, ed: T, 'n': 0173a01}
+  - {type: line-break, offset: 0, content: '', id: KR6f0072_T_000-0173a02, ed: T, 'n': 0173a02}
+  - {type: punctuation, offset: 0, content: 'N', id: KR6f0072_T_000-bkkpn1}
+  - {type: punctuation, offset: 0, content: o, id: KR6f0072_T_000-bkkpn2}
+  - {type: punctuation, offset: 0, content: ., id: KR6f0072_T_000-bkkpn3}
+  - {type: punctuation, offset: 0, content: '1', id: KR6f0072_T_000-bkkpn4}
+  - {type: punctuation, offset: 0, content: '7', id: KR6f0072_T_000-bkkpn5}
+  - {type: punctuation, offset: 0, content: '4', id: KR6f0072_T_000-bkkpn6}
+  - {type: punctuation, offset: 0, content: '9', id: KR6f0072_T_000-bkkpn7}
+  - {type: punctuation, offset: 0, content: '[', id: KR6f0072_T_000-bkkpn8}
+  - {type: punctuation, offset: 0, content: c, id: KR6f0072_T_000-bkkpn9}
+  - {type: punctuation, offset: 0, content: f, id: KR6f0072_T_000-bkkpn10}
+  - {type: punctuation, offset: 0, content: ., id: KR6f0072_T_000-bkkpn11}
+  - {type: punctuation, offset: 0, content: 'N', id: KR6f0072_T_000-bkkpn12}
+  - {type: punctuation, offset: 0, content: o, id: KR6f0072_T_000-bkkpn13}
+  - {type: punctuation, offset: 0, content: ., id: KR6f0072_T_000-bkkpn14}
+  - {type: punctuation, offset: 0, content: '3', id: KR6f0072_T_000-bkkpn15}
+  - {type: punctuation, offset: 0, content: '6', id: KR6f0072_T_000-bkkpn16}
+  - {type: punctuation, offset: 0, content: '5', id: KR6f0072_T_000-bkkpn17}
+  - {type: punctuation, offset: 0, content: ']', id: KR6f0072_T_000-bkkpn18}
+  - {type: line-break, offset: 0, content: '', id: KR6f0072_T_000-0173a03, ed: T, 'n': 0173a03}
+  - {type: variant, offset: 1533, length: 1, content: 必T37n1745_p0092a18, 大: 必}
+  - {type: variant, offset: 2150, length: 1, content: 經《淨土宗全書》（日本國立國會圖書館藏昭和3-9年再版本第5卷第93圖）, 大: 經}
+  - {type: variant, offset: 3688, length: 1, content: 名, 大: 命}
+  - {type: variant, offset: 4432, length: 1, content: 王, 大: 生}
+  - {type: variant, offset: 4629, length: 1, content: 住, 原: 經}
+  - {type: variant, offset: 4751, length: 1, content: 怒X22n0402_p0178b09, 大: 怒}
+  - {type: variant, offset: 4781, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 5665, length: 1, content: 汙X22n0402_p0179a09, 大: 污}
+  - {type: variant, offset: 5674, length: 1, content: 己《淨土宗全書》（日本國立國會圖書館藏昭和3-9年再版本第5卷第96圖）, 大: 已}
+  - {type: variant, offset: 6054, length: 1, content: 三, 大: 二}
+  - {type: variant, offset: 6109, length: 1, content: 教, 原: 報}
+  - {type: variant, offset: 6549, length: 1, content: 生, 原: 開}
+  - {type: variant, offset: 7448, length: 2, content: 通現, 大: ''}
+  - {type: variant, offset: 7482, length: 1, content: 發, 原: 發願}
+  - {type: variant, offset: 7487, length: 1, content: 狹, 大: 挾}
+  - {type: variant, offset: 7522, length: 1, content: 乘, 原: 章}
+  - {type: variant, offset: 7791, length: 3, content: 二因成T37n1749_p0184c29-p0185a01, 大: 二因成}
+  - {type: variant, offset: 8138, length: 1, content: 三T37n1749_p0184c10T37n1749_p0185c10, 大: 二}
+  - {type: variant, offset: 8324, length: 1, content: 成, 原: 廣}
+  - {type: variant, offset: 8452, length: 1, content: 徧, 大: 偏}
+  - {type: variant, offset: 8561, length: 1, content: 非X22n0402_p0188b06, 大: 悲, 原: 非}
+  - {type: variant, offset: 8740, length: 1, content: 人, 大: 仁}
+  - {type: variant, offset: 9299, length: 1, content: 失, 大: 失}
+  - {type: variant, offset: 9318, length: 1, content: 墮《淨土宗全書》（日本國立國會圖書館藏昭和3-9年再版本第5卷第106圖）T12n0365_p0346a14, 大: 墮}
+  body: []
+  back: []
+hash: sha256:519545757f174c970a01d844564c141c2fae501eeb04a56d10de81bbacce56d6

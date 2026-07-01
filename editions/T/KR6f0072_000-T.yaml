@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6f0072/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 觀無量壽經義疏
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T37/T37n1749.xml
+    old_id: T37n1749
+hash: sha256:64111f21cd5fe4a460e162bc6d462f6fc8968c07f5c2b5091d6ea5b98ee49ed1

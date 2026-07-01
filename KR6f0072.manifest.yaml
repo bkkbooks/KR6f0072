@@ -1,0 +1,57 @@
+canonical_identifier: bkk:krp/KR6f0072/v1
+canonical_location: https://kanripo.org/bkk/KR6f0072/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 觀無量壽經義疏
+  identifiers:
+    alt_id:
+    - T37n1749
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T37/T37n1749.xml
+    old_id: T37n1749
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 原
+  label: 原
+  source_xml_id: wit2
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6f0072_000.yaml, hash: 'sha256:64111f21cd5fe4a460e162bc6d462f6fc8968c07f5c2b5091d6ea5b98ee49ed1'}
+  - {seq: 2, filename: KR6f0072_002.yaml, hash: 'sha256:596ed0ab5bd30198f899015b3ab8da8408829a6875f41246fd4e1a1d6ed424e8'}
+  - {seq: 3, filename: KR6f0072_003.yaml, hash: 'sha256:856f1635234b034c9b85efaf4c135af4b0009f4b982c6edaf5eee251382b4357'}
+  markers:
+  - {seq: 2, role: markers, filename: assets/KR6f0072_002.markers.yaml, hash: 'sha256:e73be4cdec3087bfc0c506aca2186a3e3e4779c073c3f716d0ba08f0009f7f82'}
+  - {seq: 3, role: markers, filename: assets/KR6f0072_003.markers.yaml, hash: 'sha256:562ae3d45e88e585a85448d7ed13e5c5f62337576975695742c4273850a51e19'}
+table_of_contents:
+- ref:
+    seq: 2
+    marker_id: KR6f0072_T_001a-juan-start
+    span:
+    - body
+    - 0
+    - 9949
+  label: 觀無量壽經義疏本
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6f0072_T_001b-juan-start
+    span:
+    - body
+    - 0
+    - 9986
+  label: 觀無量壽經義疏末
+  type: juan
+  level: 1
+hash: sha256:184d5da0a41ea0ebbb6f95d727a1fcaceecb9cef103bb05dabcab0a46048dba2
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
